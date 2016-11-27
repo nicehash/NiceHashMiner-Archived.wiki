@@ -30,16 +30,24 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **--cuda-block-size** (if not set default 128 or ignored if unused)
   - **--cuda-grid-size** (if not set default 8192 or ignored if unused)
 
+### NVIDIA nheqminer Equihash
+  - **-cv** (if not set default 0 or ignored if unused)
+  - **-cb** (if not set default 0 or ignored if unused)
+  - **-ct** (if not set default 1 or ignored if unused)
+
+### NVIDIA eqm Equihash
+  - **-cm** (if not set default 0 or ignored if unused)  
+
 ### AMD sgminer
   - **--keccak-unroll** (if not set default 0 or ignored if unused)
   - **--hamsi-expand-big** (if not set default 4 or ignored if unused)
   - **--nfactor** (if not set default 10 or ignored if unused)
-  - **--intensity** (if not set default d or ignored if unused)
-  - **--xintensity** (if not set default -1 or ignored if unused, overrides --intensity)
+  - **--intensity** or **-I** (if not set default d or ignored if unused)
+  - **--xintensity** or **-X** (if not set default -1 or ignored if unused, overrides --intensity)
   - **--rawintensity** (if not set default -1 or ignored if unused, overrides --xintensity)
   - **--thread-concurrency** (if not set default -1 or ignored if unused)
-  - **--worksize** (if not set default -1 or ignored if unused)
-  - **--gpu-threads** (if not set default -1 or ignored if unused)
+  - **--worksize** or **-w** (if not set default -1 or ignored if unused)
+  - **--gpu-threads** or **-g** (if not set default -1 or ignored if unused)
   - **--lookup-gap** (if not set default -1 or ignored if unused)
 
 #### AMD sgminer Temperature Control (if Temperature Control disabled all options will be ignored)
@@ -54,8 +62,31 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **--cl-local-work** (if not set default  64 or ignored if unused)
   - **--cl-global-work** (if not set default 4096 * 64 or ignored if unused)
 
+### AMD nheqminer Equihash
+  - **-ov** (if not set default 0 or ignored if unused)
+  - **-ot** (if not set default 1 or ignored if unused)
+
+### AMD ClaymoreZcash Equihash
+  - **-i** (if not set default 4 or ignored if unused)
+  - **-wd** (if not set default 1 or ignored if unused)
+  - **-nofee** (if not set option will be ignored)
+  - **-li** (if not set option will be ignored)
+  - **-tt** (if not set option will be ignored)
+  - **-ttli** (if not set option will be ignored)
+  - **-tstop** (if not set option will be ignored)
+  - **-fanmax** (if not set option will be ignored)
+  - **-fanmin** (if not set option will be ignored)
+  - **-cclock** (if not set option will be ignored)
+  - **-mclock** (if not set option will be ignored)
+  - **-powlim** (if not set option will be ignored)
+  - **-cvddc** (if not set option will be ignored)
+  - **-mvddc** (if not set option will be ignored)
+
 ### CPU cpuminer
-  - **--threads=** (if not set default it will use all avaliable virtual threads)
+  - **--threads=** or **-t** (if not set default it will use all avaliable virtual threads)
   - **--cpu-affinity** (if not set option will be ignored)
   - **--cpu-priority** (if not set option will be ignored)
+
+### CPU nheqminer/eqm Equihash
+  - **-t** (if not set default it will use all avaliable virtual threads)
 
