@@ -36,7 +36,8 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **-ct** (if not set default 1 or ignored if unused)
 
 ### NVIDIA eqm Equihash
-  - **-cm** (if not set default 0 or ignored if unused)  
+  - **-cm** (if not set default 0 or ignored if unused)
+  - **-ct** (if not set default 2 **this default is set from NiceHash Miner**)  
 
 ### AMD sgminer
   - **--keccak-unroll** (if not set default 0 or ignored if unused)
