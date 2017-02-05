@@ -91,3 +91,29 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
 ### CPU nheqminer/eqm Equihash
   - **-t** (if not set default it will use all avaliable virtual threads)
 
+# How to add missing miner flag
+You can now add missing miner flags for certain miners (when manually updating/changing miners). After first start of **NiceHash Miner (v1.7.4.4 and up)** there will be an **internals** folder created. Here you will see **MinerOptionPackage_'MINER NAME'.json**. If there is a missing parameter you can edit the **GeneralOptions** for general optimizations or **TemperatureOptions** for temperature settings. This is the ccminer default:
+> {
+  "Name": "ccminer",
+  "Type": 1,
+  "GeneralOptions": [
+    {
+      "Type": "Intensity",
+      "ShortName": "-i",
+      "LongName": "--intensity=",
+      "Default": "0",
+      "FlagType": 2,
+      "Separator": ","
+    }
+  ],
+  "TemperatureOptions": []
+}
+
+There is only one general option **Intensity**. It has a short parameter name (**ShortName**), long parameter name (**LongName**), default value (**Default**), FlagType of 2 (this will be explained) and a comma separator (**Separator**).
+
+## FlagType 
+This parameter indicates how to group multiple devices:
+ - **Uni = 0** this means that the flag doesn't have any parameters 
+ - **SingleParam = 1** this means that the flag has only one parameter
+ - **MultiParam = 2**  this means that the flag accepts more than one parameter (example two gpus with different intensity values)
+ - **DuplicateMultiParam = 3** flag repeats per device (this is for OptiminerZcash intensity only)
