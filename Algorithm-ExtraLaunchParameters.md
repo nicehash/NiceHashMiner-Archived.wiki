@@ -109,7 +109,7 @@ You can now add missing miner flags for certain miners (when manually updating/c
   "TemperatureOptions": []
 }
 
-There is only one general option **Intensity**. It has a short parameter name (**ShortName**), long parameter name (**LongName**), default value (**Default**), FlagType of 2 = MultiParam  (this will be explained) and a comma separator (**Separator**).
+There is only one general option **Intensity**. It has a short parameter name (**ShortName**), long parameter name (**LongName**), default value (**Default**), FlagType of 2 = MultiParam  ([explanation](https://github.com/nicehash/NiceHashMiner/wiki/Algorithm-ExtraLaunchParameters#flagtype) ) and a comma separator (**Separator**).
 
 ## FlagType 
 This parameter indicates how to group multiple devices:
