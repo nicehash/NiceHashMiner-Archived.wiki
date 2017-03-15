@@ -5,7 +5,7 @@ Example:
 ```
 {
   "bin_3rdparty\\claymore_dual\\EthDcrMiner64.exe": // miner path
-  // key value pairs Name : Value
+  // key value pairs => "Name" : "Value"
   {
     "GPU_MAX_ALLOC_PERCENT": "100",
     "GPU_USE_SYNC_OBJECTS": "1",
