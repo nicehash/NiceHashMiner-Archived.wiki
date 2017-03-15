@@ -1,5 +1,5 @@
 You can pass in the extra launch parameters and it will enable dual mining with the second algorithm of your choice: 
-  - **-dual=Decred**
+  - **-dual=Decred** (**EXPERIMENTAL!!! you might get shares rejects**)
   - **-dual=Lbry**
   - **-dual=Pascal**
 
