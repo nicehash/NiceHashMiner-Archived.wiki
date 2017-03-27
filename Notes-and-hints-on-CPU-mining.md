@@ -1,4 +1,4 @@
-1. Please note that CPUs without [AES-NI](https://en.wikipedia.org/wiki/AES_instruction_set#Intel_and_AMD_x86_architecture) extension **are not supported**. You can check your CPU details on [CPU World website](http://www.cpu-world.com/CPUs/).
+1. Please note that CPUs without [AES / AES-NI](https://en.wikipedia.org/wiki/AES_instruction_set#Intel_and_AMD_x86_architecture) extension **are not supported**. You can check your CPU details on [CPU World website](http://www.cpu-world.com/CPUs/).
 
 2. xmr-stak-cpu **CryptoNight** miner has support for **LOCKED PAGES**; it will give more performance when enabled. How to enable: https://msdn.microsoft.com/en-gb/library/ms190730.aspx (even though the how-to is for Windows Server, the same settings applies for Windows 10; please note that you may have to restart OS after changing). You have to be logged into Windows as Administrator in order for this feature to work. To properly benchmark CPU mining it is best to reboot the system with as little auto-start applications as possible before benchmarking.
 
