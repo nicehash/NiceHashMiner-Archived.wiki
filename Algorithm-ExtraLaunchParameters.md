@@ -30,14 +30,10 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **--cuda-block-size** (if not set default 128 or ignored if unused)
   - **--cuda-grid-size** (if not set default 8192 or ignored if unused)
 
-### NVIDIA nheqminer Equihash
-  - **-cv** (if not set default 0 or ignored if unused)
-  - **-cb** (if not set default 0 or ignored if unused)
-  - **-ct** (if not set default 1 or ignored if unused)
-
-### NVIDIA eqm Equihash
-  - **-cm** (if not set default 0 or ignored if unused)
-  - **-ct** (if not set default 2 **this default is set from NiceHash Miner**)  
+### NVIDIA excavator (Equihash and Pascal)
+  - **-c1** (if not set default 0 or ignored if unused)
+  - **-c2** (if not set default 0 or ignored if unused)
+  - **-ct** (if not set default 1 for Pascal 2 for Equihash or ignored if unused)
 
 ### AMD sgminer
   - **--keccak-unroll** (if not set default 0 or ignored if unused)
@@ -50,6 +46,7 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **--worksize** or **-w** (if not set default -1 or ignored if unused)
   - **--gpu-threads** or **-g** (if not set default -1 or ignored if unused)
   - **--lookup-gap** (if not set default -1 or ignored if unused)
+  - **--remove-disabled** (enabled by default)
 
 #### AMD sgminer Temperature Control (if Temperature Control disabled all options will be ignored)
   - **--gpu-fan** (if not set default 30-60)
@@ -58,14 +55,6 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **--temp-target** (if not set default 75)
   - **--auto-fan** (if not set default it means it will not be used)
   - **--auto-gpu** (if not set default it means it will not be used)
-
-### AMD ethminer DaggerHashimoto
-  - **--cl-local-work** (if not set default  64 or ignored if unused)
-  - **--cl-global-work** (if not set default 4096 * 64 or ignored if unused)
-
-### AMD nheqminer Equihash
-  - **-ov** (if not set default 0 or ignored if unused)
-  - **-ot** (if not set default 1 or ignored if unused)
 
 ### AMD ClaymoreZcash Equihash
   - **-i** (if not set default 4 or ignored if unused)
@@ -82,14 +71,6 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **-powlim** (if not set option will be ignored)
   - **-cvddc** (if not set option will be ignored)
   - **-mvddc** (if not set option will be ignored)
-
-### CPU cpuminer
-  - **--threads=** or **-t** (if not set default it will use all avaliable virtual threads)
-  - **--cpu-affinity** (if not set option will be ignored)
-  - **--cpu-priority** (if not set option will be ignored)
-
-### CPU nheqminer/eqm Equihash
-  - **-t** (if not set default it will use all avaliable virtual threads)
 
 # How to add missing miner flag
 You can now add missing miner flags for certain miners (when manually updating/changing miners). After first start of **NiceHash Miner (v1.7.4.4 and up)** there will be an **internals** folder created. Here you will see **MinerOptionPackage_'MINER NAME'.json**. If there is a missing parameter you can edit the **GeneralOptions** for general optimizations or **TemperatureOptions** for temperature settings. This is the ccminer default:
