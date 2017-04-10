@@ -124,7 +124,7 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **-dwal** (ignored if unused)
   - **-dpsw** (ignored if unused)
   - **-dcoin** (if not set default 20 or ignored if unused)
-  - **-dcri** (if not set default 30 or ignored if unused) ** this flag is important when using with **-asm**
+  - **-dcri** (if not set default 30 or ignored if unused) => this flag is important when using with **-asm**
   - **-dcrt** (if not set default 5 or ignored if unused)
 
 #### AMD ClaymoreDual Temperature Control (if Temperature Control disabled all options will be ignored)
@@ -134,6 +134,13 @@ If you leave **ExtraLaunchParameters** empty the defaults will be used or ignore
   - **-tstop** (if not set option will be ignored)
   - **-fanmax** (if not set option will be ignored)
   - **-fanmin** (if not set option will be ignored)
+
+### AMD OptiminerZcash
+  - **--force-generic-kernel** (if not set option will be ignored)
+  - **--experimental-kernel** (if not set option will be ignored)
+  - **--nodevfee** (if not set option will be ignored)
+  - **-i** (if not set option will be ignored)
+  - **--pci-mode** (if not set option will be ignored)
 
 # How to add missing miner flag
 You can now add missing miner flags for certain miners (when manually updating/changing miners). After first start of **NiceHash Miner (v1.7.4.4 and up)** there will be an **internals** folder created. Here you will see **MinerOptionPackage_'MINER NAME'.json**. If there is a missing parameter you can edit the **GeneralOptions** for general optimizations or **TemperatureOptions** for temperature settings. This is the ccminer default:
